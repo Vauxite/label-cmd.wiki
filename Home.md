@@ -1,5 +1,5 @@
 # Label-cmd!
-This project was created because the lack of control deluge provide when finish downloading a file. The python script will based on labels, do different things. 
+This project was created because the lack of control deluge provide when finnish downloading a file. The python script will based on labels, do different things. 
 
 **Features**
 * Dynamically execute binaries based on label.
