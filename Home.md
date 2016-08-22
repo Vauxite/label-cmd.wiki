@@ -8,6 +8,7 @@ This project was created because the lack of control deluge provide when finish 
 
 **Planned features:**
 * More than one action per label.
+* Dynamically load config files.
 
 
 
